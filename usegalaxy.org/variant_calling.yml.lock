@@ -25,6 +25,7 @@ tools:
   - 5b80f544c67f
   - 5c7b70713fb5
   - 74aebe30fb52
+  - 908f2c5fedec
   - 9473cd297a76
   - cfcf33df7fc0
   tool_panel_section_id: variant_calling
@@ -33,12 +34,14 @@ tools:
   owner: blankenberg
   revisions:
   - 07e71cf6c8ef
+  - 6be51647d31a
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: snpsift
   owner: iuc
   revisions:
   - 2b3e65a4252f
+  - 2d6319686ea3
   - 2e497a770bca
   - 5fab4f81391d
   tool_panel_section_id: variant_calling
@@ -48,6 +51,7 @@ tools:
   revisions:
   - 156b60c1530f
   - a5937157062f
+  - ae2f044f7b1c
   - ef2c525bd8cd
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -91,6 +95,7 @@ tools:
 - name: snippy
   owner: iuc
   revisions:
+  - 048730aa6fd4
   - 32f2211eeec3
   - 3fe8ef358d66
   - 5bbf9eada9c2
@@ -104,6 +109,7 @@ tools:
   - 09d6e4693887
   - 2953c43180c0
   - 435b157bed6d
+  - 4e7fc9795034
   - 606542a18f82
   - 791f73caa0c8
   - e0e2fd665102
@@ -119,6 +125,7 @@ tools:
   - 3b4b2121842f
   - 4805fe3d8fda
   - 65432c3abf6c
+  - 72d76a5adbc9
   - dfadc322b065
   - e1461b5c52a0
   tool_panel_section_id: variant_calling
@@ -126,6 +133,7 @@ tools:
 - name: lofreq_filter
   owner: iuc
   revisions:
+  - 3e0e44d971d5
   - 6f9ffff040ce
   - 701d134358ad
   - 7dfca164d2e3
@@ -137,6 +145,7 @@ tools:
 - name: lofreq_indelqual
   owner: iuc
   revisions:
+  - 07cd2a0e530d
   - 2ae554b4bcca
   - 354b534eeab7
   - 426d707dfc47
@@ -155,17 +164,20 @@ tools:
   - cdaab621d454
   - dbd9f2db9ed8
   - ecd80c7c3886
+  - facfecd498e4
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: basil
   owner: iuc
   revisions:
+  - bf1bdb62d882
   - e6ef29001647
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_color_chrs
   owner: iuc
   revisions:
+  - 0ef0c12d7187
   - 36960e552ddc
   - 71dfde92fd57
   - c39113e2ae34
@@ -176,6 +188,7 @@ tools:
 - name: bcftools_plugin_frameshifts
   owner: iuc
   revisions:
+  - 2b008b4a9eb2
   - 399b40b2bcab
   - 48ac4d611e92
   - b40213125e88
@@ -187,6 +200,7 @@ tools:
   owner: crs4
   revisions:
   - 45af4a9748cf
+  - 5d60331757d3
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: gatk4_mutect2
@@ -196,6 +210,7 @@ tools:
   - 287c4af133e6
   - 3be27a9a7313
   - 53ce8be43212
+  - f4ffa507c13f
   - fb0bb7174530
   - fd2d6e035c3f
   tool_panel_section_id: variant_calling
@@ -232,11 +247,13 @@ tools:
   owner: iuc
   revisions:
   - 4e21e4f2bc48
+  - 90cf787c022c
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: snpsift_genesets
   owner: iuc
   revisions:
+  - 333c2f24e479
   - d12a810c837e
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -244,6 +261,7 @@ tools:
   owner: iuc
   revisions:
   - 93c4b04a0769
+  - c7a721c21e01
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: jasminesv
@@ -267,6 +285,7 @@ tools:
 - name: deepvariant
   owner: iuc
   revisions:
+  - 0a151b5f95e4
   - 63b68fe4af85
   - 918c8b94c8d8
   - 98fe794d2ec0
@@ -276,12 +295,14 @@ tools:
   owner: iuc
   revisions:
   - 78df8fc2b3ab
+  - c8eefc6bf631
   - d9965e143053
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: snp_dists
   owner: iuc
   revisions:
+  - 1be3e9c59601
   - f78492521996
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -289,5 +310,6 @@ tools:
   owner: iuc
   revisions:
   - 5804f786060d
+  - 67ef1dddcad9
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling

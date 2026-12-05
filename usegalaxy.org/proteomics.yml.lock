@@ -10,6 +10,7 @@ tools:
   - 3634c90301af
   - 3ec27b4cee7c
   - 7fdd9119cc4f
+  - c9b13d4069c8
   - f35bb9d0c93e
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -44,6 +45,7 @@ tools:
   - 9c52362ae7bb
   - ea0a1d50c83f
   - f522c08e900c
+  - fce1301d386c
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: msstats
@@ -60,6 +62,7 @@ tools:
 - name: eggnog_mapper
   owner: galaxyp
   revisions:
+  - 02439eb2b37d
   - 9d1fbff733cf
   - d9c3016f7283
   tool_panel_section_id: proteomics
@@ -84,23 +87,27 @@ tools:
   owner: galaxyp
   revisions:
   - 25529df60a81
+  - 3e0fdec1b948
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_featurefindermultiplex
   owner: galaxyp
   revisions:
+  - 5c64d4b7aae2
   - 9876bda3ec53
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_msgfplusadapter
   owner: galaxyp
   revisions:
+  - 2cd98b91453b
   - f5ec766d80cf
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_peptideindexer
   owner: galaxyp
   revisions:
+  - 80943dd5ca71
   - d6aca689dd48
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -108,23 +115,27 @@ tools:
   owner: galaxyp
   revisions:
   - 6ccbf9a2072c
+  - 982ef52ddab4
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_idmapper
   owner: galaxyp
   revisions:
   - adca857b4884
+  - e721a28f28f5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_metaprosip
   owner: galaxyp
   revisions:
+  - 3317a95d3189
   - 819ed5aae76f
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: colabfold_msa
   owner: iuc
   revisions:
+  - 6fbd935575ce
   - 941f89a0c552
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -132,5 +143,6 @@ tools:
   owner: iuc
   revisions:
   - 5f7a01f8ea28
+  - 9d65257c56de
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics

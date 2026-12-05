@@ -9,6 +9,7 @@ tools:
   - 05143043ca13
   - 1588f9076e32
   - 222c02df5d55
+  - 40097499798c
   - 4a229a7ad638
   - 6fabdcde0214
   - 8334dc98c48e
@@ -27,8 +28,9 @@ tools:
 - name: plotly_ml_performance_plots
   owner: bgruening
   revisions:
-  - 62e3a4e8c54c
   - 1c5dcef5ce0f
+  - 62e3a4e8c54c
+  - f234e2e59d76
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: plotly_regression_performance_plots
@@ -48,6 +50,7 @@ tools:
   - 6cd09d7b5f37
   - 836d1aa3e89a
   - a6e57ff585c0
+  - eb55da80c5e2
   - edb534491f92
   - fd5dbf0f732e
   tool_panel_section_id: graph_display_data
@@ -70,6 +73,7 @@ tools:
   - 374e9062d874
   - 53460afd5115
   - '566197475670'
+  - 94f3fd9ade04
   - ca7cb0eaad62
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -78,6 +82,7 @@ tools:
   revisions:
   - 290a11559985
   - 4b519282a05b
+  - 6eeb8f9a22ea
   - a64dc31ab7f2
   - c4bde687c846
   - df7356989ac1
@@ -109,6 +114,7 @@ tools:
   revisions:
   - 6f134426c2b0
   - cdb9e89e2970
+  - d0b9dd19e919
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: mummer
@@ -120,6 +126,7 @@ tools:
 - name: taxonomy_krona_chart
   owner: crs4
   revisions:
+  - 01a54504b6aa
   - e9005d1f3cfd
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -140,6 +147,7 @@ tools:
   revisions:
   - 067592b6b312
   - 21e491ad532a
+  - 5589b888ae50
   - 94fe43e75ddc
   - b2860df42e16
   - b9e31c5c01c7
@@ -150,12 +158,14 @@ tools:
   owner: iuc
   revisions:
   - 635c90a27692
+  - a5055c0d190b
   - b16989c1e3a7
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: fasta_nucleotide_color_plot
   owner: iuc
   revisions:
+  - 0c8cba9badcf
   - e4b5401adcec
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -163,6 +173,7 @@ tools:
   owner: iuc
   revisions:
   - 10515715c940
+  - 28320e68ff9f
   - 3d059e9c2fba
   - a4d83ba2a1bc
   - d3a9e32672ec
@@ -175,6 +186,7 @@ tools:
   revisions:
   - 11869c5becd8
   - 355a82227003
+  - 457ffc1c1c62
   - 497d700a5229
   - 536078949ae4
   - b0d96516e6a5
@@ -190,11 +202,13 @@ tools:
   - 90928b255abb
   - b1268b7544d3
   - fcb6a19960c6
+  - ffcb4db567f9
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: ggplot2_point
   owner: iuc
   revisions:
+  - 1336484a4e6b
   - 1acf88921176
   - 299307abd804
   - 3b12bf9b4b87
@@ -211,6 +225,7 @@ tools:
   - 0e7290688b50
   - 637cf21db396
   - 9c52a8130729
+  - aa4edc1c6f6c
   - d6c41b454cc1
   - d8305f18060e
   - e44775efb2dc
@@ -220,6 +235,7 @@ tools:
   owner: iuc
   revisions:
   - 6e8eb0c0d91f
+  - 703c11e9e432
   - 8f62f666dcb6
   - a490b70e46fc
   tool_panel_section_id: graph_display_data
@@ -244,12 +260,14 @@ tools:
 - name: jvarkit_wgscoverageplotter
   owner: iuc
   revisions:
+  - 7fad80299572
   - ac048a34cac3
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: newick_utils
   owner: iuc
   revisions:
+  - 77a7e69dd018
   - b4163d2f64ab
   - fe4235285ee8
   tool_panel_section_id: graph_display_data
@@ -259,12 +277,14 @@ tools:
   revisions:
   - 03c13085aecc
   - bd99e8fbde97
+  - e38f11142101
   - f1691de443a7
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: pe_histogram
   owner: iuc
   revisions:
+  - 594b85e4237a
   - bd1416eea1f0
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -275,6 +295,7 @@ tools:
   - 44c66e8d21e6
   - 6c571966cfb9
   - 7c9417381ad5
+  - bbc035c67df6
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: pygenometracks
@@ -289,6 +310,7 @@ tools:
   - 59fd173ac850
   - 5cec5fb749f0
   - 7dd841a32245
+  - 86d0ebe09628
   - a1abfa420d9d
   - eca03db4f612
   tool_panel_section_id: graph_display_data
@@ -305,6 +327,7 @@ tools:
   - 73b8cb5bddcd
   - 83c573f2e73c
   - a363ba287b88
+  - ac35afe595d4
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: krona_text

@@ -6,6 +6,7 @@ tools:
 - name: scanpy_plot
   owner: iuc
   revisions:
+  - 3560333de511
   - 6adf98e782f3
   - 6f5349dd5c49
   - 7647e5cd1b8b
@@ -26,6 +27,7 @@ tools:
   - 9d33775ec67d
   - c5d3684f7c4c
   - e4c99c83dfbf
+  - f096e702f7d4
   - f54f0f0598ad
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -33,13 +35,14 @@ tools:
   owner: iuc
   revisions:
   - 277313130da5
+  - 28fca3c7f00d
   - 2d02d9702d3a
   - 3c86f71498bc
   - 5511647110ff
   - a03ff8633507
   - b409c2486353
-  - f87ed6503715
   - d636ce5cde16
+  - f87ed6503715
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_normalize
@@ -52,6 +55,7 @@ tools:
   - a407e7f8bdc1
   - ab55fe8030b6
   - c9cb76cf8d6c
+  - cce57eeeaa54
   - d844935c906c
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -60,25 +64,27 @@ tools:
   revisions:
   - 35bc2eb568ed
   - 3e4e1cf73d98
+  - 4d8f983cd751
+  - 635795e8e2d4
   - 6acb08931836
   - 6f83f8fd381f
   - aaa5da8e73a9
   - b2df381a6004
   - edec35114f72
-  - 4d8f983cd751
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_remove_confounders
   owner: iuc
   revisions:
+  - 1d5d61a8f47b
   - 215733a383f2
   - 458e8f43a775
   - 73ab2ac53d06
   - 80d4e2cac903
   - bf2017df9837
   - c2ef03559dc6
-  - d18e7a6e5cd4
   - c65fce500915
+  - d18e7a6e5cd4
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: anndata_export
@@ -86,6 +92,7 @@ tools:
   revisions:
   - 0cb889db0910
   - 32c5c85cbc12
+  - ba87dc6946a1
   - c0b037b12765
   - c5ac926c838f
   - e1c3c2f2a834
@@ -97,6 +104,7 @@ tools:
   - 00712416fdaa
   - '499059586799'
   - 93dd15e13e6a
+  - a82bed364e1a
   - ae1e5d9d8972
   - cfc3f5a57dc6
   - fb9e030ffae4
@@ -109,6 +117,7 @@ tools:
   - 383dcb0500f9
   - 39e945f0b2c1
   - 6f0d0c784f09
+  - 8d71879034eb
   - ee98d611afc6
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -117,6 +126,7 @@ tools:
   revisions:
   - 3d748954434b
   - 43cb7b5a6fe7
+  - 4f52a1835164
   - 8db95f488f0f
   - ed4996a16f7f
   tool_panel_section_id: single_cell
@@ -124,6 +134,7 @@ tools:
 - name: modify_loom
   owner: iuc
   revisions:
+  - 03a479581820
   - 4b0adaa31c95
   - 59be31ac9dc3
   - 7784821452ac
@@ -135,6 +146,7 @@ tools:
   owner: iuc
   revisions:
   - 2c1200fba922
+  - 2ee6ff4d70fc
   - a9caad671439
   - cdf4443d5625
   - cfe1e6c28d95
@@ -144,6 +156,7 @@ tools:
   owner: iuc
   revisions:
   - 0bff0ee0683a
+  - 713f9dd0f77e
   - 7e014059a88d
   - a4b734cd253b
   - c4f39bf4a068
@@ -154,6 +167,7 @@ tools:
   revisions:
   - 43c146e25a43
   - 7608d5faee41
+  - 81aacdf3a656
   - b83fbc90161e
   - d45f092caf24
   tool_panel_section_id: single_cell
@@ -164,6 +178,7 @@ tools:
   - 37a47c4fd84d
   - 41f34e925bd5
   - be4646256624
+  - debffa24f4b1
   - f3eb2291da05
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -174,6 +189,7 @@ tools:
   - 69018f285aa3
   - a6821f856a1e
   - c8434a623268
+  - fb7906aa5791
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: raceid_trajectory
@@ -181,6 +197,7 @@ tools:
   revisions:
   - 2af7c5086a96
   - 44b935f2271b
+  - 51e0736263e4
   - 72979cac22b2
   - e93b008c637a
   tool_panel_section_id: single_cell
@@ -191,6 +208,7 @@ tools:
   - 7fd39eb52f38
   - 8ed4e80e8799
   - ba64b91ed2b9
+  - bf1e0bdec1db
   - e9283529cba1
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -200,6 +218,7 @@ tools:
   - 474a69c47184
   - 7143938df06e
   - a1698b43abeb
+  - cc64914b0cf4
   - d82d999fa716
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -207,6 +226,7 @@ tools:
   owner: ebi-gxa
   revisions:
   - 1e9616772e16
+  - 3027cb62adbd
   - 3a4564b9d685
   - 6b97ffba31da
   tool_panel_section_id: single_cell
@@ -216,6 +236,7 @@ tools:
   revisions:
   - 2861ca3bfe4d
   - 5c62f39aab8f
+  - 64dd8bb151e1
   - 82bd7bf93454
   - ae467daae2f7
   tool_panel_section_id: single_cell
@@ -225,6 +246,7 @@ tools:
   revisions:
   - 22f2957da902
   - 2b6913c840bf
+  - 4cc9362782b4
   - f86b2c3bc459
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -232,6 +254,7 @@ tools:
   owner: ebi-gxa
   revisions:
   - 04bdc69f00d7
+  - 4428dba93375
   - 59028945c857
   - 988edd5fa902
   - c4f7fb2b1f70
@@ -240,6 +263,7 @@ tools:
 - name: scanpy_compute_graph
   owner: ebi-gxa
   revisions:
+  - 22bd5861706d
   - 3cf0177ed87e
   - 5ec3b715809c
   - 6417cccad133
@@ -252,6 +276,7 @@ tools:
   - 181d61d2f3cd
   - 384cacc40611
   - a147dce191e9
+  - abdb61e4afa3
   - fe727a9496ea
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -262,6 +287,7 @@ tools:
   - ad70b3552c99
   - bd4a244faeb8
   - e31937baa330
+  - ea91cfd0444e
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_find_cluster
@@ -269,6 +295,7 @@ tools:
   revisions:
   - 15e8a4c60418
   - 2ccd9f9e2cd0
+  - 36735850e461
   - 621d7d7a605f
   - 8dc3d8941217
   tool_panel_section_id: single_cell
@@ -280,12 +307,14 @@ tools:
   - 7042ce140caa
   - 81c34e67f262
   - a57c0538e56b
+  - d8f5224005bb
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_plot_embed
   owner: ebi-gxa
   revisions:
   - 35f6611fb8c3
+  - 7d5c97823f8b
   - 9fafbfcdee0d
   - a71086d2e55f
   tool_panel_section_id: single_cell
@@ -295,6 +324,7 @@ tools:
   revisions:
   - 31e5e6d606ef
   - 53a251c6d991
+  - 7ef2403a250d
   - 825dfd66e3fb
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -302,6 +332,7 @@ tools:
   owner: ebi-gxa
   revisions:
   - 4e4420ed5292
+  - 73d43034c860
   - a8c73996ac50
   - b9dd12ab0550
   tool_panel_section_id: single_cell
@@ -309,6 +340,7 @@ tools:
 - name: scanpy_read_10x
   owner: ebi-gxa
   revisions:
+  - 078aa23c9374
   - 4d13979de6ee
   - 9afcfcd1d215
   - c8391a25dee3
@@ -320,6 +352,7 @@ tools:
   - 2cef3539f420
   - 3111bcf039dd
   - 5bea4f3c4edf
+  - c354af93f567
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: gtf2gene_list
@@ -333,6 +366,7 @@ tools:
   owner: bgruening
   revisions:
   - 04b494623f8e
+  - b3aea985597c
   - c9944a2600f1
   - e32b215b7c04
   - e4c01dcece8b
@@ -379,6 +413,7 @@ tools:
 - name: scanpy_regress_variable
   owner: ebi-gxa
   revisions:
+  - 0bab2ae44e7a
   - 1200b55768ce
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -387,6 +422,7 @@ tools:
   revisions:
   - 282819d09a4f
   - 2cfd0db49bbc
+  - 48f0fb3061b1
   - 7ffaa0968da3
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -395,12 +431,14 @@ tools:
   revisions:
   - 7705cc75ac18
   - 8c64a2da3869
+  - fde4c972e7c5
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: music_manipulate_eset
   owner: bgruening
   revisions:
   - 22232092be53
+  - b5185a4f5209
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: music_deconvolution
@@ -408,12 +446,14 @@ tools:
   revisions:
   - 2ba99a52bd44
   - 56371b5a2da9
+  - 8cd2ecfa2e61
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: music_compare
   owner: bgruening
   revisions:
   - 4447ed460308
+  - d817b3807562
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: episcanpy_build_matrix
@@ -426,18 +466,21 @@ tools:
   owner: iuc
   revisions:
   - 29f5f25b9935
+  - 4f1baeda3aca
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: sinto_barcode
   owner: iuc
   revisions:
   - d1b34ac42b8f
+  - e188e2c2598b
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: sinto_fragments
   owner: iuc
   revisions:
   - 29e6bfb2cf49
+  - 6f66f523a9b7
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: baredsc_1d
@@ -487,5 +530,6 @@ tools:
   revisions:
   - 883c33ef3372
   - 90e95e9ee190
+  - f66590d0d3af
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell

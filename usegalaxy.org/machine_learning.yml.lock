@@ -16,6 +16,7 @@ tools:
   - 980bf31faa05
   - 9991c4ddde14
   - b237f27a8afc
+  - cbf36b5ec2c1
   - ce00f1cccb03
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -26,6 +27,7 @@ tools:
   - 2a853a2d2e72
   - 2b8d85927742
   - 2d8478144bb2
+  - 4d6281c141d5
   - 4d81e3e2fb63
   - 61a6132df9e0
   - 8a794e6d3388
@@ -39,6 +41,7 @@ tools:
   owner: bgruening
   revisions:
   - 053570bac5ea
+  - 0581dcfc466b
   - 1f0c955fabc7
   - 20cd4269deb2
   - 522137aaa9c4
@@ -60,6 +63,7 @@ tools:
   - 4a5266c96889
   - 508ce0649bec
   - 61b2d8f8811e
+  - 7260394d42da
   - 77c04469e8b8
   - 7f6079deac6f
   - 9d77b259ef27
@@ -71,6 +75,7 @@ tools:
   revisions:
   - 253b3aaf0d91
   - ae4b593c99f8
+  - b3ee1739bd10
   - b78007bf1cb8
   - b8378d4791b7
   - b94babda32e4
@@ -87,6 +92,7 @@ tools:
   - adf9f8d5ab9a
   - bde62c243b7e
   - caf7d2b71a48
+  - d5950f9cdecb
   - ddc4fe317a92
   - e03a58b31c12
   - e23cfe4be9d4
@@ -103,6 +109,7 @@ tools:
   - 867caa39eaa4
   - 89deaf399ff7
   - 9fda0b82f419
+  - ad90ba983391
   - adaf2457d6ec
   - bd27a211182a
   - c9ddd20d25d0
@@ -113,6 +120,7 @@ tools:
   owner: bgruening
   revisions:
   - 0474777be433
+  - 083cd481b54c
   - 30f892a9b46d
   - 4b359039f09f
   - 5d5d9cc554f9
@@ -135,6 +143,7 @@ tools:
   - 73d2ef652879
   - 80852884053f
   - b7c3e9a3b954
+  - c02003b36bf8
   - d2afc87db26b
   - f458724cc317
   - f9639b488779
@@ -150,6 +159,7 @@ tools:
   - 7c2e71e4acf3
   - ab2c393080f9
   - ab9977548806
+  - ac87f91582d3
   - b4ba9602a36e
   - db7eb7302fc9
   - e99cccc3ca13
@@ -163,6 +173,7 @@ tools:
   - 103aaea17119
   - 1ae5dfd5ac17
   - 1ddf415cb349
+  - 1e2f30c440a4
   - 25ab6b4e376e
   - 301e07345c93
   - 36e8d6d5d01b
@@ -187,6 +198,7 @@ tools:
   - 97dce66fe158
   - 9c3e1d3235c8
   - b1eda492f063
+  - cce2623e64ee
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_pairwise_metrics
@@ -201,6 +213,7 @@ tools:
   - 7614281473da
   - b07416ec8d16
   - c84ab9ca4e5c
+  - cfe921188b81
   - e79200975daf
   - f24deab884d0
   tool_panel_section_id: machine_learning
@@ -217,6 +230,7 @@ tools:
   - 8b1b2b91f8d0
   - 9871a634540f
   - aa83e7e3c398
+  - b08be9b423a9
   - cd02bf168d23
   - d33d37f32e54
   tool_panel_section_id: machine_learning
@@ -226,6 +240,7 @@ tools:
   revisions:
   - 1dd433d2c92c
   - 2d7c60aa6c62
+  - 3f47455838a9
   - 73e7f1c76ece
   - 7dd3fb35904f
   - 8eed73e8e04d
@@ -246,6 +261,7 @@ tools:
   - 3ab7af14f1b5
   - 407495139a09
   - 4ecc0ce9d0a2
+  - 6ece71719df2
   - 841a6cc5fc58
   - a07ab242b0b5
   - d868914bce73
@@ -266,6 +282,7 @@ tools:
   - ae0fafb53c1d
   - c2cd3219543a
   - d84b3a229a52
+  - f02b9a8fd24c
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_data_preprocess
@@ -281,6 +298,7 @@ tools:
   - 826c3e68e7a9
   - a5c2ce4ea328
   - add3c3a7c2b4
+  - b7c7c9da1f82
   - eb9da067ab26
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -289,6 +307,7 @@ tools:
   revisions:
   - 0ee984c1cbd6
   - 15bcf1a7543b
+  - 4e57fc04604d
   - 55703205546f
   - 6ffedbe712c0
   - 80ca74b1cb36
@@ -305,6 +324,7 @@ tools:
   revisions:
   - 146133e04fbc
   - 1e98dbb8d5bc
+  - 32c09deb3897
   - 5c9fb40ae174
   - 6000c1589f33
   - 627be0156505
@@ -323,6 +343,7 @@ tools:
   - 237ae72d58a3
   - 2d032cff49eb
   - 4335cec181ba
+  - 49ad99846957
   - 6adef419e041
   - 7696d389675c
   - 87cb9cb44d1f
@@ -338,6 +359,7 @@ tools:
   - 14f0ccc85505
   - 3e4a7684d402
   - 40f4447733b2
+  - 4c5081dab096
   - 63417d0acc72
   - 913bf1c4c7bb
   - 91c4e3331208
@@ -353,6 +375,7 @@ tools:
   revisions:
   - 17999807dc1b
   - 1c25f305db70
+  - 2118651e3949
   - 734c66aa945a
   - 8e447b95e6a8
   - adb084b901cc
@@ -371,6 +394,7 @@ tools:
   - 145208b3579d
   - 3312fb686ffb
   - 33c564caa3c4
+  - 444a0c5da66b
   - 6e25381dad5c
   - a2e3cf2f9f40
   - b6f5443c4f58
@@ -385,6 +409,7 @@ tools:
   - 044729657181
   - 0926c2b1315f
   - 22e73afd5206
+  - 4518afec4129
   - 4a1cd790e323
   - 61fb99c55558
   - bfc44324a773
@@ -404,6 +429,7 @@ tools:
   - 61634a87efc7
   - a4f18bbb4eca
   - caeb57858702
+  - dd0598cb9c94
   - f93f0cdbaf18
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -413,6 +439,7 @@ tools:
   - 05143043ca13
   - 1588f9076e32
   - 222c02df5d55
+  - 40097499798c
   - 4a229a7ad638
   - 6fabdcde0214
   - 8334dc98c48e
@@ -429,6 +456,7 @@ tools:
   - 3045d322d4ac
   - 74f96ebc5554
   - 8e95b68b178b
+  - ab0c4cb885a7
   - b7d104ede67e
   - c48ffc96fe79
   - d562708bb095
@@ -440,6 +468,7 @@ tools:
   - 03e0da430d44
   - 24c1cc2dd4a4
   - 3af626081467
+  - 7f782e69afd0
   - 945a53c248de
   - c17f3eacdb14
   - caf164dd0e18
@@ -457,6 +486,7 @@ tools:
   - e29894cdea47
   - ead8f1822587
   - f1b9a42d6809
+  - f7e7b133945f
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: scipy_sparse
@@ -464,6 +494,7 @@ tools:
   revisions:
   - 42b513bed40b
   - 4efac966af2a
+  - 5118ae177119
   - 6d1a9fae57eb
   - 92e09b827300
   - 9f9cf31e3111
@@ -483,6 +514,7 @@ tools:
   owner: iuc
   revisions:
   - 693bfd012601
+  - 8ea9dc1b0bd9
   - d49893faf877
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning

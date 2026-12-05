@@ -6,6 +6,7 @@ tools:
 - name: fastqc
   owner: devteam
   revisions:
+  - 2c64fded1286
   - 3d0c7bdf12f5
   - 5ec9f6bceaee
   - e7b2202befea
@@ -15,6 +16,7 @@ tools:
 - name: trimmomatic
   owner: pjbriggs
   revisions:
+  - 1e48c8ed7790
   - 898b67846b47
   - d94aff5ee623
   - dfa082f84068
@@ -31,6 +33,7 @@ tools:
   - abfd8a6544d7
   - b2f1f75d49c4
   - bf675f34b056
+  - ca7fced90f71
   - f7985e0479b9
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
@@ -39,6 +42,7 @@ tools:
   revisions:
   - b1cea1b2fcd0
   - e2cf940128d5
+  - e4c69443362d
   - f0e7deab6518
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
@@ -46,6 +50,7 @@ tools:
   owner: devteam
   revisions:
   - 59003d0543cd
+  - 5d39ad51de11
   - cc0fd298cc17
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
@@ -53,6 +58,7 @@ tools:
   owner: devteam
   revisions:
   - 21796f46e0ba
+  - 81718e0eba05
   - ad116ae3f4d9
   - b6b54ba71bd8
   tool_panel_section_id: fastq_quality_control
@@ -63,6 +69,7 @@ tools:
   - 3987db70a4b0
   - 7cf5b1d072b5
   - 867ab348287d
+  - c38184e51140
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
 - name: prinseq
@@ -71,6 +78,7 @@ tools:
   - 02befcb391f5
   - 1ee282794de3
   - 654b3a274ed5
+  - dbd2e239117c
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
 - name: fastqe
@@ -87,6 +95,7 @@ tools:
 - name: fastq_info
   owner: bgruening
   revisions:
+  - 2bca15e630a4
   - 7a821cd57b43
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
