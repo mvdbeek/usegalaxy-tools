@@ -18,6 +18,7 @@ tools:
 - name: cuffcompare
   owner: devteam
   revisions:
+  - 0366d167d364
   - e66b9b5b8580
   - f648e5180e40
   tool_panel_section_id: rna_analysis__deprecated_
@@ -26,6 +27,7 @@ tools:
   owner: devteam
   revisions:
   - d080005cffe1
+  - df40fefcc676
   - e04dbae2abe0
   tool_panel_section_id: rna_analysis__deprecated_
   tool_panel_section_label: RNA Analysis (deprecated)
@@ -34,11 +36,13 @@ tools:
   revisions:
   - 679d93c99757
   - 6dc45faebc1d
+  - a55f47f580e9
   tool_panel_section_id: rna_analysis__deprecated_
   tool_panel_section_label: RNA Analysis (deprecated)
 - name: cuffnorm
   owner: devteam
   revisions:
+  - 7e58536d5cc6
   - 9a854107dbb2
   - f5b2ee725d34
   tool_panel_section_id: rna_analysis__deprecated_
@@ -48,6 +52,7 @@ tools:
   revisions:
   - 6a6717a5f421
   - 86285ddd4512
+  - b6fd78078bb3
   - cf747d1bd79a
   tool_panel_section_id: rna_analysis__deprecated_
   tool_panel_section_label: RNA Analysis (deprecated)
@@ -56,6 +61,7 @@ tools:
   revisions:
   - 43221aef70e2
   - af3e173cad7f
+  - cd969b7f207c
   - d3ae7d9c2202
   tool_panel_section_id: rna_analysis__deprecated_
   tool_panel_section_label: RNA Analysis (deprecated)

@@ -7,6 +7,7 @@ tools:
   owner: iuc
   revisions:
   - 071084070619
+  - 17a12488df9f
   - 3ddd99c7efee
   tool_panel_section_id: collection_operations
   tool_panel_section_label: Collection Operations
@@ -21,6 +22,7 @@ tools:
 - name: collection_element_identifiers
   owner: iuc
   revisions:
+  - 3e27acfa4830
   - d3c07d270a50
   tool_panel_section_id: collection_operations
   tool_panel_section_label: Collection Operations
@@ -28,10 +30,10 @@ tools:
   owner: bgruening
   revisions:
   - 0046692724f9
+  - 2dae863c8f42
   - 6cbe2f30c2d7
   - baabc30154cd
   - d57735dd27b0
   - e77b954f0da5
-  - 2dae863c8f42
   tool_panel_section_id: collection_operations
   tool_panel_section_label: Collection Operations

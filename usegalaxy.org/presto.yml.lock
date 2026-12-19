@@ -16,6 +16,7 @@ tools:
   owner: iuc
   revisions:
   - 097b44ff88db
+  - 70886213656d
   - 967b96c6005a
   - ef917c03493c
   - faba8f53524e
@@ -27,11 +28,13 @@ tools:
   - 0b103d43a2c7
   - 620f3b0a1430
   - 824d24bfe8dd
+  - c27cb87b23d4
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_parselog
   owner: iuc
   revisions:
+  - 0b08e52ccb42
   - 488cd05be723
   - fc1fd003bc80
   - fd8f1ac582bd
@@ -42,6 +45,7 @@ tools:
   revisions:
   - 1ed5b0772f98
   - 4049467b8bb8
+  - 6f79c59ff49f
   - 90315cb06d06
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
@@ -50,6 +54,7 @@ tools:
   revisions:
   - 49e7407445c3
   - 7bdff30820bf
+  - a09f50cb4f73
   - f47efbc66fad
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
@@ -59,6 +64,7 @@ tools:
   - 14e648d05cce
   - 36ad790eda96
   - 98b0b4c22e69
+  - b2d53a1c45ba
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_filterseq
@@ -67,12 +73,14 @@ tools:
   - 196b83ac37f2
   - 33a09d40751f
   - 7b102129b1e8
+  - a7c041046bbb
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_collapseseq
   owner: iuc
   revisions:
   - 3364fd7073ca
+  - 37b528b50efc
   - c60bd515e46d
   - d1a1b738c119
   tool_panel_section_id: presto
@@ -81,6 +89,7 @@ tools:
   owner: iuc
   revisions:
   - 1844a3d2c887
+  - 2b0bbc1c2d5d
   - 5b059629cce0
   - 7c7df98db5a9
   tool_panel_section_id: presto
@@ -91,12 +100,14 @@ tools:
   - 0af48f0b7eb8
   - 44c980933450
   - 540fcbdac82e
+  - bf08cbbee8e9
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_alignsets
   owner: iuc
   revisions:
   - 0b4bd722367d
+  - 1fd5f69d4d81
   - 40102188d44e
   - fa4cf8d895f4
   tool_panel_section_id: presto
